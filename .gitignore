@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Default MASAE_DATA_ROOT / ARTIFACTS_ROOT / WORK_ROOT from env.sh
+data_root/
+artifacts/
+work/
+
+*.pt
+*.safetensors
+*.log

@@ -1,0 +1,31 @@
+# Python 3.10. See environment.yml / scripts/setup_env.sh for the conda environment.
+
+# Core
+torch==2.10.0               # CUDA 12.8 build: --index-url https://download.pytorch.org/whl/cu128
+torchvision
+transformers==4.49.0        # InternVL3 is loaded with trust_remote_code on this version
+tokenizers
+sentencepiece==0.2.1
+protobuf==6.33.5
+safetensors==0.7.0
+accelerate==1.12.0
+huggingface-hub==0.36.2
+numpy==1.26.4
+pillow==12.1.1
+tqdm==4.67.3
+tensorboard==2.20.0
+
+# InternVL3 remote modeling code
+timm
+einops
+
+# Preference optimisation
+peft==0.18.1
+deepspeed==0.18.7           # needs GCC >= 9 and CUDA_HOME
+
+# Benchmarks (CHAIR uses NLTK; AMBER's scorer uses spaCy + en_core_web_lg)
+nltk==3.9.2
+spacy==3.8.11
+
+# Downloads
+gdown==5.2.1
